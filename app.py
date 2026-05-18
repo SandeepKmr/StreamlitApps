@@ -69,7 +69,7 @@ st.caption("Upload a CSV with a `Symbol` column and download daily, weekly, and 
 
 uploaded_file = st.file_uploader("Upload Nifty symbols CSV", type=["csv"])
 
-st.info("Symbols like `RELIANCE` are converted to `RELIANCE.NS`. Symbols already containing a dot are used as-is.")
+st.info("Symbols like `ADANI` are converted to `RELIANCE.NS`. Symbols already containing a dot are used as-is.")
 
 if uploaded_file is not None:
     try:
